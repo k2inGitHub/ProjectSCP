@@ -1,0 +1,47 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]ser[Ss]ettings/
+
+# IDE / editor artifacts
+.vs/
+.vscode/
+.idea/
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.suo
+*.tmp
+*.cache
+*.bak
+
+# Unity auto-generated solution/projects (usually regenerate)
+*.csproj
+*.sln
+*.unityproj
+*.mono
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Crashlytics generated file
+crashlytics-build.properties
+
+# Optional: addressable/asset database caches
+**/AddressableAssetsData/*/*.bin*
+
+# Unity export packages (often large, not needed in repo)
+*.unitypackage
+*.unitypackage.meta
+
+# If you use JetBrains Rider plugins
+*.DotSettings.user
+

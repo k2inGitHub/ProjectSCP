@@ -1,0 +1,43 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+UserSettings/
+
+# Build outputs
+Build/
+Builds/
+
+# IDE/system artifacts
+.vs/
+.idea/
+.DS_Store
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+
+# Large/binary assets (usually not useful for AI indexing)
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+*.fbx
+*.blend
+*.psd
+*.tga
+*.png
+*.jpg
+*.jpeg
+*.mp3
+*.wav
+*.ogg
+*.mp4
+*.mov
+*.zip
+*.7z
+*.rar
